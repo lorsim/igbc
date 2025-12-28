@@ -1,6 +1,8 @@
 import { Router } from "express";
 import { getCreditsHandler } from "../controllers/credit.controller.js";
 
-export const creditRouter = Router();
+const router = Router();
 
-creditRouter.get("/", getCreditsHandler);
+router.get("/", getCreditsHandler);
+
+export default router;

@@ -4,7 +4,9 @@ import {
   getAssessmentHandler,
 } from "../controllers/assessment.controller.js";
 
-export const assessmentRouter = Router();
+const router = Router();
 
-assessmentRouter.post("/", createAssessmentHandler);
-assessmentRouter.get("/:id", getAssessmentHandler);
+router.post("/", createAssessmentHandler);
+router.get("/:id", getAssessmentHandler);
+
+export default router;

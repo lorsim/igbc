@@ -1,6 +1,8 @@
 import { Router } from "express";
 import { getCategories } from "../controllers/category.controller.js";
 
-export const categoryRouter = Router();
+const router = Router();
 
-categoryRouter.get("/", getCategories);
+router.get("/", getCategories);
+
+export default router;
