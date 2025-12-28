@@ -8,7 +8,7 @@ Interactive tool to evaluate IGBC Green Homes Certification feasibility by asses
 React, TypeScript, Vite, TailwindCSS, React Router, @react-pdf/renderer
 
 ### Backend: 
-Node.js, Express, MongoDB, Zod
+Node.js, Express,Typescript, MongoDB, Zod
 
 ## Setup
 ### Backend
@@ -58,3 +58,4 @@ GET  /api/assessments/:id
 
 ## Notes
 Untouched credits default to NO
+
