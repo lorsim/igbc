@@ -56,3 +56,5 @@ POST /api/assessments
 GET  /api/assessments/:id
 ```
 
+## Notes
+Untouched credits default to NO
